@@ -1,17 +1,18 @@
 # Hi, I'm Omar Magdy 👋
 
-**Senior IT Officer & Cybersecurity Engineer, especially Offensive Security** in Cairo, Egypt, with 4+ years of hands-on IT and Cybersecurity operations across companies: a Fintech Company with all its sites and before that a third-party company that specialized in Technology services.
+**Senior IT Officer & Cybersecurity Engineer, especially Offensive Security** based in Cairo, Egypt, with 4+ years of hands-on IT, Cybersecurity operations and Cybersecurity compliance such as CIS Benchmark  across companies: a Fintech Company with all its sites and before that a third-party company that specialized in Technology services.
 
 
 - 💼 **Now:** Senior IT Officer for the Fintech Company.
 - 🎯 **Open to:** Offensive Security Engineer and penetration tester roles, on-site, hybrid or remote
-- 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/omar-magdy-583221246/)
+- 📫 **Contact:** 🔗 [LinkedIn](https://www.linkedin.com/in/omar-magdy-583221246/)
 
 ---
 ## 🛠️ Skills
 
 | Area | Tools |
 |---|---|
+| **Cybersecurity** | Penetration Testing, Reconnaissance, Enumeration, Vulnerability Assessment, Exploitation, Reporting  |
 | **Windows** | Windows Server, Active Directory, DNS, DHCP, Group Policy, file shares, NTFS permissions |
 | **Linux** | Ubuntu Server, SSH, nginx, Kali |
 | **Networking** | TCP/IP, routers, Switches, access points |
@@ -37,5 +38,10 @@
   * CCNA ── Training listed with IT Gate Academy
 
 - **Scripting languages:**
+  * PowerShell, Bash, Python and Bash ── Training listed with IT Gate Academy
 
+---
 
+## 📖 Education 
+
+ - Faculty of Modern Academy in Maadi | Computer Science Department 
